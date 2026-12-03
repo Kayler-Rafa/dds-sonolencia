@@ -1,0 +1,13 @@
+sessao=S1
+roteiro=olhos abertos, olhando para a frente, piscar natural
+inicio=2026-12-03 07:52:49
+duracao_s=600.0
+quadros=11247
+quadros_com_rosto=11247
+limiar=0.1710
+marcacao=roteiro
+simulado=0
+bipes=unico (sem contagem; 1 bipe fecha, 1 bipe abre)
+throttled_ini=throttled=0x0
+throttled_fim=throttled=0x0
+obs=luz natural (dia), sem oculos, IR desligado

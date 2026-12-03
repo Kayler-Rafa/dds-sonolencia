@@ -1,0 +1,13 @@
+sessao=S5b
+roteiro=10 piscadas longas de ~0,8 s (controle)
+inicio=2026-12-03 08:25:06
+duracao_s=305.9
+quadros=5708
+quadros_com_rosto=5708
+limiar=0.1710
+marcacao=roteiro
+simulado=0
+bipes=unico (sem contagem; 1 bipe fecha, 1 bipe abre)
+throttled_ini=throttled=0x0
+throttled_fim=throttled=0x0
+obs=luz natural (dia), sem oculos, IR desligado

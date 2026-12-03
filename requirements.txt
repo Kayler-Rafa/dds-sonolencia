@@ -1,0 +1,12 @@
+# DDS-01 — dependências do banco de testes (notebook)
+# Exatamente a mesma versão que roda no Raspberry Pi 3 Model B.
+#
+#   python -m venv .venv
+#   .venv\Scripts\activate      (Windows)   |   source .venv/bin/activate   (Linux/macOS)
+#   pip install -r requirements.txt
+#
+# NÃO acrescente opencv-python aqui: o mediapipe já traz o opencv-contrib-python
+# na versão certa. As versões novas do opencv-python exigem numpy>=2 e quebram
+# a instalação, porque o mediapipe exige numpy<2.
+
+mediapipe==0.10.18

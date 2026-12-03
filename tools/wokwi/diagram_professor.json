@@ -1,0 +1,642 @@
+{
+  "version": 1,
+  "author": "Rafael Diniz - DDS-01",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "id": "bb1",
+      "type": "wokwi-breadboard-half",
+      "top": 0,
+      "left": 0,
+      "rotate": 180,
+      "attrs": {}
+    },
+    {
+      "id": "pico",
+      "type": "wokwi-pi-pico",
+      "top": 4,
+      "left": 415,
+      "rotate": 90,
+      "attrs": {
+        "env": "micropython-20260406-v1.28.0"
+      }
+    },
+    {
+      "id": "led1",
+      "type": "wokwi-led",
+      "top": 149,
+      "left": 57.4,
+      "rotate": 180,
+      "attrs": {
+        "color": "green"
+      }
+    },
+    {
+      "id": "r1",
+      "type": "wokwi-resistor",
+      "top": 122.55,
+      "left": 19.2,
+      "attrs": {
+        "value": "330"
+      }
+    },
+    {
+      "id": "led2",
+      "type": "wokwi-led",
+      "top": 149,
+      "left": 134.2,
+      "rotate": 180,
+      "attrs": {
+        "color": "yellow"
+      }
+    },
+    {
+      "id": "r2",
+      "type": "wokwi-resistor",
+      "top": 122.55,
+      "left": 96.0,
+      "attrs": {
+        "value": "330"
+      }
+    },
+    {
+      "id": "led3",
+      "type": "wokwi-led",
+      "top": 149,
+      "left": 211.0,
+      "rotate": 180,
+      "attrs": {
+        "color": "red"
+      }
+    },
+    {
+      "id": "r3",
+      "type": "wokwi-resistor",
+      "top": 122.55,
+      "left": 172.8,
+      "attrs": {
+        "value": "330"
+      }
+    },
+    {
+      "id": "btn1",
+      "type": "wokwi-pushbutton-6mm",
+      "top": 90.8,
+      "left": 277.8,
+      "rotate": 90,
+      "attrs": {
+        "color": "blue"
+      }
+    },
+    {
+      "id": "bz1",
+      "type": "wokwi-buzzer",
+      "top": 1.0,
+      "left": 213.6,
+      "attrs": {
+        "mode": "accurate"
+      }
+    },
+    {
+      "id": "r4",
+      "type": "wokwi-resistor",
+      "top": 55.35,
+      "left": 192.0,
+      "attrs": {
+        "value": "1000"
+      }
+    },
+    {
+      "id": "q1",
+      "type": "wokwi-gate-not",
+      "top": -56,
+      "left": 245.4,
+      "attrs": {}
+    },
+    {
+      "id": "fan_p",
+      "type": "wokwi-junction",
+      "top": 155.2,
+      "left": 640.2,
+      "attrs": {}
+    },
+    {
+      "id": "fan_n",
+      "type": "wokwi-junction",
+      "top": 170.2,
+      "left": 640.2,
+      "attrs": {}
+    },
+    {
+      "id": "pot1",
+      "type": "wokwi-slide-potentiometer",
+      "top": 230,
+      "left": 514,
+      "rotate": 180,
+      "attrs": {
+        "travelLength": "30",
+        "value": "300"
+      }
+    },
+    {
+      "id": "t1",
+      "type": "wokwi-text",
+      "top": 20,
+      "left": 358,
+      "attrs": {
+        "text": "J1"
+      }
+    },
+    {
+      "id": "t2",
+      "type": "wokwi-text",
+      "top": 60,
+      "left": 574,
+      "attrs": {
+        "text": "J2"
+      }
+    },
+    {
+      "id": "t3",
+      "type": "wokwi-text",
+      "top": 92,
+      "left": -30,
+      "attrs": {
+        "text": "J3"
+      }
+    },
+    {
+      "id": "t4",
+      "type": "wokwi-text",
+      "top": 100,
+      "left": 331,
+      "attrs": {
+        "text": "J4"
+      }
+    },
+    {
+      "id": "t5",
+      "type": "wokwi-text",
+      "top": -141,
+      "left": 42,
+      "attrs": {
+        "text": "J5"
+      }
+    },
+    {
+      "id": "t6",
+      "type": "wokwi-text",
+      "top": -14,
+      "left": 88,
+      "attrs": {
+        "text": "J6"
+      }
+    },
+    {
+      "id": "t7",
+      "type": "wokwi-text",
+      "top": -127,
+      "left": 109,
+      "attrs": {
+        "text": "J7"
+      }
+    },
+    {
+      "id": "t8",
+      "type": "wokwi-text",
+      "top": -14,
+      "left": 165,
+      "attrs": {
+        "text": "J8"
+      }
+    },
+    {
+      "id": "t9",
+      "type": "wokwi-text",
+      "top": -113,
+      "left": 186,
+      "attrs": {
+        "text": "J9"
+      }
+    },
+    {
+      "id": "t10",
+      "type": "wokwi-text",
+      "top": 210,
+      "left": 226,
+      "attrs": {
+        "text": "J10"
+      }
+    },
+    {
+      "id": "t11",
+      "type": "wokwi-text",
+      "top": 219,
+      "left": 300,
+      "attrs": {
+        "text": "J11 pino 13"
+      }
+    },
+    {
+      "id": "t12",
+      "type": "wokwi-text",
+      "top": -14,
+      "left": 309,
+      "attrs": {
+        "text": "J12"
+      }
+    },
+    {
+      "id": "t13",
+      "type": "wokwi-text",
+      "top": -99,
+      "left": 210,
+      "attrs": {
+        "text": "J13"
+      }
+    },
+    {
+      "id": "t14",
+      "type": "wokwi-text",
+      "top": -14,
+      "left": 262,
+      "attrs": {
+        "text": "J14"
+      }
+    },
+    {
+      "id": "tq",
+      "type": "wokwi-text",
+      "top": -71,
+      "left": 262,
+      "attrs": {
+        "text": "Q1 BC338"
+      }
+    },
+    {
+      "id": "t15",
+      "type": "wokwi-text",
+      "top": -14,
+      "left": 286,
+      "attrs": {
+        "text": "J15"
+      }
+    },
+    {
+      "id": "tf",
+      "type": "wokwi-text",
+      "top": 154,
+      "left": 655,
+      "attrs": {
+        "text": "VENTOINHA (pinos 4 e 6)"
+      }
+    },
+    {
+      "id": "tp",
+      "type": "wokwi-text",
+      "top": 342,
+      "left": 584,
+      "attrs": {
+        "text": "EAR (olho)"
+      }
+    },
+    {
+      "id": "tpi",
+      "type": "wokwi-text",
+      "top": 150,
+      "left": 400,
+      "attrs": {
+        "text": "Pi 3 (Pico)"
+      }
+    }
+  ],
+  "connections": [
+    [
+      "pico:GND.4",
+      "bb1:bn.8",
+      "black",
+      [
+        "v-142.5",
+        "h-160.35"
+      ]
+    ],
+    [
+      "pico:VBUS",
+      "bb1:bp.24",
+      "orange",
+      [
+        "v13.5",
+        "h28.25",
+        "v-294",
+        "h-534.2"
+      ]
+    ],
+    [
+      "bb1:bn.25",
+      "bb1:tn.25",
+      "black",
+      [
+        "h-34.2",
+        "v174"
+      ]
+    ],
+    [
+      "bb1:bp.1",
+      "bb1:tp.1",
+      "red",
+      [
+        "h23",
+        "v174"
+      ]
+    ],
+    [
+      "r1:1",
+      "bb1:29t.d",
+      "gray",
+      []
+    ],
+    [
+      "r1:2",
+      "bb1:25t.d",
+      "gray",
+      []
+    ],
+    [
+      "led1:A",
+      "bb1:25t.a",
+      "",
+      []
+    ],
+    [
+      "led1:C",
+      "bb1:24t.a",
+      "",
+      []
+    ],
+    [
+      "pico:GP10",
+      "bb1:29t.e",
+      "green",
+      [
+        "v-198.5",
+        "h-377.95",
+        "v232"
+      ]
+    ],
+    [
+      "bb1:24t.e",
+      "bb1:bn.20",
+      "black",
+      [
+        "h4.8",
+        "v-106.9"
+      ]
+    ],
+    [
+      "r2:1",
+      "bb1:21t.d",
+      "gray",
+      []
+    ],
+    [
+      "r2:2",
+      "bb1:17t.d",
+      "gray",
+      []
+    ],
+    [
+      "led2:A",
+      "bb1:17t.a",
+      "",
+      []
+    ],
+    [
+      "led2:C",
+      "bb1:16t.a",
+      "",
+      []
+    ],
+    [
+      "pico:GP11",
+      "bb1:21t.e",
+      "gold",
+      [
+        "v-184.5",
+        "h-301.15",
+        "v218"
+      ]
+    ],
+    [
+      "bb1:16t.e",
+      "bb1:bn.13",
+      "black",
+      [
+        "h4.8",
+        "v-106.9"
+      ]
+    ],
+    [
+      "r3:1",
+      "bb1:13t.d",
+      "gray",
+      []
+    ],
+    [
+      "r3:2",
+      "bb1:9t.d",
+      "gray",
+      []
+    ],
+    [
+      "led3:A",
+      "bb1:9t.a",
+      "",
+      []
+    ],
+    [
+      "led3:C",
+      "bb1:8t.a",
+      "",
+      []
+    ],
+    [
+      "pico:GP12",
+      "bb1:13t.e",
+      "red",
+      [
+        "v-170.5",
+        "h-214.75",
+        "v204"
+      ]
+    ],
+    [
+      "bb1:8t.e",
+      "bb1:bn.7",
+      "black",
+      [
+        "h-4.8",
+        "v-106.9"
+      ]
+    ],
+    [
+      "btn1:2.l",
+      "bb1:3b.f",
+      "",
+      []
+    ],
+    [
+      "btn1:1.l",
+      "bb1:1b.f",
+      "",
+      []
+    ],
+    [
+      "btn1:2.r",
+      "bb1:3t.e",
+      "",
+      []
+    ],
+    [
+      "btn1:1.r",
+      "bb1:1t.e",
+      "",
+      []
+    ],
+    [
+      "pico:GP16",
+      "bb1:3t.a",
+      "purple",
+      [
+        "v78.5",
+        "h-75.55"
+      ]
+    ],
+    [
+      "bb1:1b.j",
+      "bb1:bn.2",
+      "black",
+      [
+        "v-21.4",
+        "h-13",
+        "v-18.3"
+      ]
+    ],
+    [
+      "pico:GP13",
+      "bb1:11b.j",
+      "blue",
+      [
+        "v-156.5",
+        "h-181.15"
+      ]
+    ],
+    [
+      "bz1:1",
+      "bb1:8b.f",
+      "black",
+      [
+        "h-4.8"
+      ]
+    ],
+    [
+      "bz1:2",
+      "bb1:5b.f",
+      "red",
+      [
+        "h14"
+      ]
+    ],
+    [
+      "r4:1",
+      "bb1:11b.i",
+      "gray",
+      []
+    ],
+    [
+      "r4:2",
+      "bb1:7b.i",
+      "gray",
+      []
+    ],
+    [
+      "q1:IN",
+      "bb1:7b.j",
+      "violet",
+      []
+    ],
+    [
+      "q1:OUT",
+      "bb1:8b.j",
+      "gray",
+      [
+        "v-20",
+        "h-105.6"
+      ]
+    ],
+    [
+      "bb1:6b.i",
+      "bb1:bn.5",
+      "black",
+      [
+        "h4.8",
+        "v-49.3"
+      ]
+    ],
+    [
+      "bb1:5b.i",
+      "bb1:bp.4",
+      "red",
+      [
+        "v-39.3"
+      ]
+    ],
+    [
+      "pico:VSYS",
+      "fan_p:J",
+      "red",
+      [
+        "v23.5"
+      ]
+    ],
+    [
+      "pico:GND.8",
+      "fan_n:J",
+      "black",
+      [
+        "v38.5"
+      ]
+    ],
+    [
+      "pico:GND.7",
+      "pot1:GND",
+      "black",
+      [
+        "v160.5"
+      ]
+    ],
+    [
+      "pico:GP28",
+      "pot1:SIG",
+      "orange",
+      [
+        "v83.5",
+        "h250.85",
+        "v57"
+      ]
+    ],
+    [
+      "pico:3V3",
+      "pot1:VCC",
+      "red",
+      [
+        "v73.5",
+        "h241.65",
+        "v87"
+      ]
+    ]
+  ],
+  "dependencies": {},
+  "serialMonitor": {
+    "display": "always"
+  }
+}

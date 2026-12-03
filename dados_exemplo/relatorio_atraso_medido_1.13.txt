@@ -1,0 +1,63 @@
+== S1  (S1_2026-12-03_075249_quadros.csv)
+   duração 599.9 s | 11247 linhas | período mediano 0.053 s
+   sem rosto: 0 (0.0 %) | fechamentos marcados: 0
+   por quadro: VP 0 | FN 0 | FP 786 | VN 10461 | transição (fora) 0
+   acurácia 93.0 % | sensibilidade — | especificidade 93.0 % | falsos/positivos FP/(VP+FP) 100.0 %
+   sem piscadas espontâneas (190 piscadas, 547 quadros fora): FP 239 | acurácia 97.8 % | especificidade 97.8 % | FP/(VP+FP) 100.0 %
+   tempo em nível: N0 474.8 s (79.2 %) | N1 116.0 s (19.3 %) | N2 0.0 s (0.0 %) | N3 9.1 s (1.5 %)
+   entradas em N1/N2/N3: 9/3/3 | N3 por hora: 18.0
+   alertas N3: verdadeiros 0 | falsos 3 | FP/(VP+FP) por alerta 100.0 % | falsos N3 por hora 18.0
+== S4  (S4_2026-12-03_080807_quadros.csv)
+   duração 599.9 s | 11235 linhas | período mediano 0.053 s
+   sem rosto: 0 (0.0 %) | fechamentos marcados: 0
+   por quadro: VP 0 | FN 0 | FP 974 | VN 10261 | transição (fora) 0
+   acurácia 91.3 % | sensibilidade — | especificidade 91.3 % | falsos/positivos FP/(VP+FP) 100.0 %
+   sem piscadas espontâneas (292 piscadas, 807 quadros fora): FP 167 | acurácia 98.4 % | especificidade 98.4 % | FP/(VP+FP) 100.0 %
+   tempo em nível: N0 464.8 s (77.5 %) | N1 132.1 s (22.0 %) | N2 0.0 s (0.0 %) | N3 3.0 s (0.5 %)
+   entradas em N1/N2/N3: 9/1/1 | N3 por hora: 6.0
+   alertas N3: verdadeiros 0 | falsos 1 | FP/(VP+FP) por alerta 100.0 % | falsos N3 por hora 6.0
+== S5  (S5_2026-12-03_081922_quadros.csv)
+   duração 306.9 s | 5772 linhas | período mediano 0.053 s
+   sem rosto: 0 (0.0 %) | fechamentos marcados: 10
+   por quadro: VP 275 | FN 26 | FP 196 | VN 5128 | transição (fora) 147
+   acurácia 96.1 % | sensibilidade 91.4 % | especificidade 96.3 % | falsos/positivos FP/(VP+FP) 41.6 %
+   sem piscadas espontâneas (74 piscadas, 188 quadros fora): FP 8 | acurácia 99.4 % | especificidade 99.8 % | FP/(VP+FP) 2.8 %
+   tempo em nível: N0 224.3 s (73.1 %) | N1 55.3 s (18.0 %) | N2 0.0 s (0.0 %) | N3 27.3 s (8.9 %)
+   entradas em N1/N2/N3: 12/9/9 | N3 por hora: 105.6
+   alertas N3: verdadeiros 9 | falsos 0 | FP/(VP+FP) por alerta 0.0 % | falsos N3 por hora 0.0
+   fechamentos que chegaram ao N3: 9/10 | latência média 1.24 s (mín 1.11, máx 1.49)
+      # 1 dur 2.00 s -> --
+      # 2 dur 2.00 s -> N3 em 1.25 s
+      # 3 dur 2.00 s -> N3 em 1.11 s
+      # 4 dur 2.00 s -> N3 em 1.19 s
+      # 5 dur 2.00 s -> N3 em 1.22 s
+      # 6 dur 2.00 s -> N3 em 1.16 s
+      # 7 dur 2.00 s -> N3 em 1.30 s
+      # 8 dur 2.00 s -> N3 em 1.16 s
+      # 9 dur 2.00 s -> N3 em 1.31 s
+      #10 dur 2.00 s -> N3 em 1.49 s
+== S5b  (S5b_2026-12-03_082506_quadros.csv)
+   duração 305.7 s | 5708 linhas | período mediano 0.053 s
+   sem rosto: 0 (0.0 %) | fechamentos marcados: 10
+   por quadro: VP 65 | FN 9 | FP 267 | VN 5216 | transição (fora) 151
+   acurácia 95.0 % | sensibilidade 87.8 % | especificidade 95.1 % | falsos/positivos FP/(VP+FP) 80.4 %
+   sem piscadas espontâneas (65 piscadas, 181 quadros fora): FP 86 | acurácia 98.2 % | especificidade 98.4 % | FP/(VP+FP) 57.0 %
+   tempo em nível: N0 245.2 s (80.2 %) | N1 48.3 s (15.8 %) | N2 9.0 s (3.0 %) | N3 3.1 s (1.0 %)
+   entradas em N1/N2/N3: 1/1/1 | N3 por hora: 11.8
+   alertas N3: verdadeiros 0 | falsos 1 | FP/(VP+FP) por alerta 100.0 % | falsos N3 por hora 11.8
+   fechamentos que chegaram ao N3: 1/10 | latência média 1.19 s (mín 1.19, máx 1.19)
+      # 1 dur 0.80 s -> N3 em 1.19 s
+      # 2 dur 0.80 s -> --
+      # 3 dur 0.80 s -> --
+      # 4 dur 0.80 s -> --
+      # 5 dur 0.80 s -> --
+      # 6 dur 0.80 s -> --
+      # 7 dur 0.80 s -> --
+      # 8 dur 0.80 s -> --
+      # 9 dur 0.80 s -> --
+      #10 dur 0.80 s -> --
+
+== TOTAL (4 sessões; margem 0.2 s, tolerância 1.0 s, atraso de reação 1.13 s, piscada ≤ 0.4 s)
+   por quadro: VP 340 | FN 35 | FP 2223 | VN 31066 | acurácia 93.3 % | sensibilidade 90.7 % | especificidade 93.3 % | FP/(VP+FP) 86.7 %
+   sem piscadas espontâneas: FP 500 | acurácia 98.3 % | especificidade 98.4 % | FP/(VP+FP) 59.5 %
+   alertas N3: verdadeiros 9 | falsos 5 | FP/(VP+FP) 35.7 %
